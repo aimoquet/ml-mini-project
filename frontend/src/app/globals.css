@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #FEF2E8;
+  --foreground: #000000;
+
+  /* Neobrutal Core Colors */
+  --color-main: #FD9745;
+  --color-main-accent: #FC7403;
+  --color-lime: #A3E635;
+  --color-sky: #60A5FA;
+  --color-red: #F87171;
+  --color-yellow: #FACC15;
+  --color-overlay: rgba(0, 0, 0, 0.8);
+  --color-secondary-black: #212121;
+  --color-card-bg: #FFFFFF;
+  --color-sidebar: #1a1a1a;
+  --color-sidebar-text: #f0f0f0;
+  --color-muted: #6B7280;
+
+  /* Neobrutal Shadows */
+  --shadow-neobrutal: 4px 4px 0px 0px #000;
+  --shadow-neobrutal-lg: 6px 6px 0px 0px #000;
+  --shadow-neobrutal-sm: 2px 2px 0px 0px #000;
+
+  /* Border */
+  --border-base: 2px solid #000;
+  --border-thick: 3px solid #000;
+
+  /* Radius */
+  --radius-base: 4px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-bg: var(--background);
+  --color-main: var(--color-main);
+  --color-main-accent: var(--color-main-accent);
+  --color-lime: var(--color-lime);
+  --color-sky: var(--color-sky);
+  --color-red: var(--color-red);
+  --color-yellow: var(--color-yellow);
+  --color-overlay: var(--color-overlay);
+  --color-secondary-black: var(--color-secondary-black);
+  --color-card-bg: var(--color-card-bg);
+  --color-sidebar: var(--color-sidebar);
+  --color-muted: var(--color-muted);
+
+  --shadow-neobrutal: var(--shadow-neobrutal);
+  --shadow-neobrutal-lg: var(--shadow-neobrutal-lg);
+  --shadow-neobrutal-sm: var(--shadow-neobrutal-sm);
+
+  --radius-base: var(--radius-base);
+
+  --font-sans: 'Space Grotesk', Arial, Helvetica, sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Space Grotesk', Arial, Helvetica, sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0e6d8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
